@@ -1,1 +1,1 @@
-## This site describes the various hardware components and their connections
+### This site describes the various hardware components and their connections
