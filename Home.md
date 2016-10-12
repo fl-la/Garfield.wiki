@@ -1,1 +1,1 @@
-Welcome to the ALF wiki!
+# Welcome to the ALF wiki!
