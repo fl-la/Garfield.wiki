@@ -24,7 +24,7 @@ All versions starting with 0 (e.g 0.1) contains at least the following component
 | Version | Description | related git version |HW SysId|output files folder|
 |:---------:|:-----------|:--------------------:|-------|------|
 | 0.1     | This is the initial version. It contains all components described in @Overivew.| SHA 25fc800d | 0x01112016| /01112016 |
-
+| 0.2|  Contains all components from V0.1 plus some peripheral and a faster clock | a3f4dc95 | 0x13112016 | /13112016
 
 ## Detail Description
 ### V0.1
@@ -36,5 +36,15 @@ All versions starting with 0 (e.g 0.1) contains at least the following component
 + HPS and FPGA are connected via one 50 MHz clock, this will change in later versions
 ![HardwareComponents_V0.1_png]
 
+### V0.2
+
++ alle features from version V0.1
++ additional one I2C and one SPI with 3 chipselects (only 2 are physical connected)
++ the IOs for the lighting of the car are added
++ 8 GPIOs for generic use are added. Only one is physical connected will be used for Data/Command switch of the tft.
+![HardwareComponents_V0.2_png]
 ---
+All concret phyiscal connections are documented in the schematics.
+
 [HardwareComponents_V0.1_png]:https://github.com/Alabamajack/Garfield/wiki/img/HardwareComponents_V0.1.png "Overview Hardware Components V0.1"
+[HardwareComponents_V0.2_png]:https://github.com/Alabamajack/Garfield/wiki/img/HardwareComponents_V0.2.png "Overview Hardware Components V0.2"
