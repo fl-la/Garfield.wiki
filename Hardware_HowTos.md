@@ -14,3 +14,15 @@ The programming process will take a little time because there must be first laod
 which allows us to write to the flash device.
 
 When you want to download application code to the NIOS2, there could be a system timestampe error. This is not a problem, just take care of expected SYSID = loaded SYSID!
+
+### Proper settings of QSYS to find all IPs
+
+Under QSYS -> Tools -> Options there must be the two enties to the following folders under /FPGA_Design
+- ip_intern
+- ip_extern
+
+It should look like in the screenshot:
+![QSYS_Settings.png]
+
+
+[QSYS_Settings.png]:https://github.com/Alabamajack/Garfield/wiki/img/Qsys_settings.png "Proper QSYS settings for iP-Cores"
