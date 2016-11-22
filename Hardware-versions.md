@@ -44,7 +44,8 @@ All versions starting with 0 (e.g 0.1) contains at least the following component
 + the IOs for the lighting of the car are added
 + 8 GPIOs for generic use are added. Only one is physical connected will be used for Data/Command switch of the tft.
 ![HardwareComponents_V0.2_png]
----
+
+***
 All concret phyiscal connections are documented in the schematics.
 
 [HardwareComponents_V0.1_png]:https://github.com/Alabamajack/Garfield/wiki/img/HardwareComponents_V0.1.png "Overview Hardware Components V0.1"
