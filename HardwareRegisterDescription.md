@@ -45,7 +45,7 @@ There are two instances of the PWM_Generator. The first is to control the drivin
 | **Bit**     | **Name** | **Access** | **Reset Value** | **Description** |
 |:---------:|------|:--------:|:-------------:|-------------|
 | `0`       |  enable  |    RW    |      0       |   Enable bit for the core          |
-| `1`       |  clear  |     RW   |    0         |       Clear bit. clears the result register and set it to 0      |
+| `1`       |  clear  |     W   |    0         |       Clear bit. clears the result register and set it to 0; Must not be manually set to 0 after clearing. With the next rising edge of the clock it goes down on itself.      |
 | `2`       |  reset   |   W |         0    |       Resets the whole core and set all values to default. At a read operation, it is always 0       |
 | `15 ... 3` |   not accessable   |       - |      0       |    -         |
 | `16` |   error   |  R |      0       |  Indicates an error within the counting process. You should reset the core! |

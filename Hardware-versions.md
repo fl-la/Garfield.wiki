@@ -26,6 +26,7 @@ All versions starting with 0 (e.g 0.1) contains at least the following component
 | 0.1     | This is the initial version. It contains all components described in @Overivew.| SHA 25fc800d | 0x01112016| /01112016 |
 | 0.2|  Contains all components from V0.1 plus some peripheral and a faster clock | SHA a3f4dc95 | 0x13112016 | /13112016
 | 0.21 | like version V0.2, but build with Quartus license -> there is additional a flashable file  *.jic within the folder| SHA 64c0c80e | 0x13112016 | /13112016_f
+| 0.3 | like version V0.2, but added PWM and rotary encoder | |0x06012017 | /06012017|
 
 ## Detail Description
 ### V0.1
@@ -39,12 +40,17 @@ All versions starting with 0 (e.g 0.1) contains at least the following component
 
 ### V0.2
 
-+ alle features from version V0.1
++ all features from version V0.1
 + additional one I2C and one SPI with 3 chipselects (only 2 are physical connected)
 + the IOs for the lighting of the car are added
 + 8 GPIOs for generic use are added. Only one is physical connected will be used for Data/Command switch of the tft.
 ![HardwareComponents_V0.2_png]
 
+### V0.3
+
++ all features from version V0.2
++ added a rotary encoder IP Core
++ added a pwm IP Core with two instances (for motor and steering)
 ***
 All concret phyiscal connections are documented in the schematics.
 
